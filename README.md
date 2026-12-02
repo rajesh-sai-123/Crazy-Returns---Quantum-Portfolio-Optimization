@@ -63,7 +63,7 @@ streamlit run app.py
 
 📸 Screenshots
 
-(https://github.com/madhavarapuchandrasekharasrisai/Crazy-Returns---Quantum-Portfolio-Optimization/blob/main/home%20page.png)
+([[https://github.com/rajesh-sai-123/Crazy-Returns---Quantum-Portfolio-Optimization/blob/main/home%20page.png]](https://github.com/rajesh-sai-123/Crazy-Returns---Quantum-Portfolio-Optimization/blob/main/home%20page.png))
 
 📚 Roadmap
 
